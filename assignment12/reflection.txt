@@ -1,0 +1,8 @@
+1. Static vs Interactive Visualizations:
+Static visualizations provide a fixed snapshot of data, which is useful for reports or printed materials. Interactive visualizations allow users to explore the data dynamically, filter, zoom, and focus on details of interest, making it more engaging and flexible.
+
+2. Advantages of Dashboards:
+Dashboards enable real-time data exploration and monitoring. They allow users to quickly identify trends, anomalies, and patterns without needing to generate separate charts or reports, making decision-making faster and more informed.
+
+3. Interactive Tools like Plotly and Dash:
+Using interactive tools such as Plotly and Dash improves data communication by allowing stakeholders to engage directly with data. Complex datasets become easier to understand, and insights can be explored and customized, enhancing clarity and collaboration in professional settings.
